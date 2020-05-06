@@ -1,6 +1,7 @@
 # Documentation
 ## Fonctionnement
 ## Installation
+[Installation Libs Teensy](https://github.com/gtranche/JVSy/wiki/D%C3%A9pendance-Teensy)
 ## PCB
 [Informations sur la PCB](https://github.com/gtranche/JVSy/wiki/PCB)
 ## A faire
