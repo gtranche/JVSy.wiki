@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki du jvsy.
+# Documentation
 ## Fonctionnement
 ## Installation
 
