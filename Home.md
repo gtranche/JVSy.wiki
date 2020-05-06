@@ -2,7 +2,7 @@
 ## Fonctionnement
 [Matériel](https://github.com/gtranche/JVSy/wiki/Mat%C3%A9riel-n%C3%A9cessaire)
 ## Installation
-
+[Installation/Mise à jour](https://github.com/gtranche/JVSy/wiki/Installation-et-mise-%C3%A0-jour)
 ## Compilation
 [Installation Libs Teensy](https://github.com/gtranche/JVSy/wiki/D%C3%A9pendance-Teensy)
 ## PCB
