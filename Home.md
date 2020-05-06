@@ -15,6 +15,7 @@
 * Possibilité de gérer les guns au joystick
 * Etudier une version à la souris
 * Mode 4 joueurs
+## FAQ
 
 
 
